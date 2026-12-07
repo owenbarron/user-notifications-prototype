@@ -1,0 +1,96 @@
+/* Page-specific layout only. Components come from kit/antd-kit.css. */
+
+/* ---------- List page ---------- */
+.list-toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.msg-cell { max-width: 380px; }
+.msg-cell .msg-title { font-weight: 600; }
+.msg-cell .msg-snippet { color: var(--text-3); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.chan-tags { display: flex; gap: 4px; flex-wrap: wrap; }
+.progress { display: inline-block; width: 64px; height: 6px; border-radius: 3px; background: var(--fill-2); vertical-align: middle; margin-left: 6px; overflow: hidden; }
+.progress > span { display: block; height: 100%; background: var(--info); transition: width .3s; }
+
+/* ---------- Composer ---------- */
+.back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--text-3); margin-bottom: 8px; cursor: pointer; }
+.back-link:hover { color: var(--primary); }
+.composer { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start; }
+.composer-main { display: flex; flex-direction: column; gap: 16px; }
+.filter-grid { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px 16px; align-items: start; }
+.filter-grid > .lbl { padding-top: 5px; color: var(--text-2); }
+.activity { display: flex; flex-direction: column; gap: 10px; padding-top: 5px; }
+.activity .ant-input-number { height: 24px; width: 56px; padding: 0 7px; margin: 0 2px; }
+
+.chan-card .ant-card-head { font-size: 15px; }
+.chan-card .ant-card-head .head-left { display: flex; align-items: center; gap: 10px; }
+.chan-card.off .ant-card-head { border-bottom: 0; color: var(--text-3); }
+.chan-card.off .ant-card-body { display: none; }
+.chan-body { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 24px; }
+.chan-fields .ant-form-item:last-child { margin-bottom: 0; }
+.chan-fields .ant-input { width: 100%; }
+.chan-fields textarea.ant-input { min-height: 96px; }
+.var-row { display: flex; align-items: center; gap: 4px; margin-top: 6px; }
+.var-row .ant-btn-sm { font-size: 12px; font-family: SFMono-Regular, Menlo, monospace; }
+.counter.over { color: var(--warning-text); }
+.tag-nice { margin-left: 6px; font-weight: 400; }
+
+/* previews */
+.preview-label { font-size: 12px; color: var(--text-3); margin-bottom: 6px; }
+.sms-preview { background: var(--bg-layout); border-radius: 18px; padding: 14px 12px 18px; }
+.sms-preview .from { text-align: center; font-size: 11px; color: var(--text-3); margin-bottom: 10px; }
+.sms-bubble { background: #e9e9eb; border-radius: 16px; padding: 8px 12px; font-size: 13px; line-height: 1.4; max-width: 92%;
+  white-space: pre-wrap; word-break: break-word; }
+.email-preview { border: 1px solid var(--split); border-radius: var(--radius-lg); overflow: hidden; font-size: 12px; }
+.email-preview .subj { padding: 8px 12px; border-bottom: 1px solid var(--split); font-weight: 600; background: var(--table-head); }
+.email-preview .head { background: var(--primary); padding: 10px 12px; }
+.email-preview .head img { height: 14px; filter: brightness(0) invert(1); display: block; }
+.email-preview .body { padding: 12px; line-height: 1.5; min-height: 80px; }
+.email-preview .body p { margin: 0 0 8px; white-space: pre-wrap; word-break: break-word; }
+.email-preview .foot { padding: 8px 12px; color: var(--text-3); font-size: 11px; border-top: 1px solid var(--split); background: var(--table-head); }
+.push-preview { background: var(--bg-layout); border-radius: 18px; padding: 12px; }
+.push-banner { background: rgba(255,255,255,.92); border-radius: 14px; padding: 10px 12px; display: grid; grid-template-columns: 28px 1fr; gap: 4px 10px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.08); font-size: 12.5px; }
+.push-banner .app-icon { grid-row: span 3; width: 28px; height: 28px; border-radius: 7px; background: var(--primary); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+.push-banner .app-row { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-3); text-transform: uppercase; letter-spacing: .03em; }
+.push-banner .t { font-weight: 600; }
+.push-banner .b { color: var(--text-2); word-break: break-word; }
+.empty-preview { color: var(--text-4); }
+
+.when-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.when-row input[type=datetime-local] { width: 220px; }
+
+/* ---------- Reach panel ---------- */
+.reach { position: sticky; top: 16px; }
+.reach .ant-card-body { padding: 20px; }
+.reach-total { display: flex; align-items: baseline; justify-content: space-between; }
+.reach-total .ant-statistic-content { font-size: 30px; }
+.reach-sub { color: var(--text-3); font-size: 12px; margin-top: 2px; }
+.reach-chan { padding: 12px 0; border-top: 1px solid var(--split); }
+.reach-chan:first-of-type { margin-top: 16px; }
+.reach-chan .row { display: flex; justify-content: space-between; align-items: baseline; }
+.reach-chan .name { font-weight: 600; }
+.reach-chan .num { font-weight: 600; font-size: 16px; font-variant-numeric: tabular-nums; }
+.reach-chan .why { color: var(--text-3); font-size: 12px; margin-top: 2px; }
+.reach-chan .cost { margin-top: 6px; font-size: 12px; color: var(--text-2); display: flex; justify-content: space-between; }
+.reach-chan.off .name, .reach-chan.off .num { color: var(--text-4); font-weight: 400; }
+.reach-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--split); }
+.reach-actions .ant-btn { width: 100%; }
+.reach-actions .state { font-size: 12px; color: var(--text-3); text-align: center; }
+.reach-actions .state.ok { color: var(--primary-active); }
+
+/* ---------- Confirm modal / log drawer ---------- */
+.confirm-table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; }
+.confirm-table td { padding: 8px 0; border-bottom: 1px solid var(--split); }
+.confirm-table td.n { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.confirm-table td.d { color: var(--text-3); font-size: 12px; text-align: right; padding-left: 12px; }
+.confirm-table tr:last-child td { border-bottom: 0; }
+.modal-sub { color: var(--text-2); }
+.log-section { margin-bottom: 24px; }
+.log-section h4 { margin-bottom: 12px; }
+.log-msg { border: 1px solid var(--split); border-radius: var(--radius-lg); padding: 12px 16px; margin-bottom: 8px; }
+.log-msg .k { font-size: 12px; color: var(--text-3); margin-bottom: 4px; }
+.log-msg .v { white-space: pre-wrap; word-break: break-word; }
+.ant-table td.num, .ant-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Sidebar: keep the long submenu label on one line beside its New tag */
+.ant-menu-sub .ant-menu-item { white-space: nowrap; padding-right: 8px; }
+.ant-menu-sub .ant-menu-item .new-flag { margin-right: 0; }
